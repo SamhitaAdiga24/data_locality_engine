@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ephemeral run output, but keep the two CSVs that are evidence
+out/*.csv
+!out/latency.csv
+!out/latency_replica_hit.csv
